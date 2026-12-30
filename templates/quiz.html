@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quiz</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0645a5, #00c6d7);
+            margin: 0;
+            padding: 30px;
+        }
+
+        .quiz-container {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #0756b5;
+        }
+
+        .question {
+            margin: 25px 0;
+            padding: 15px;
+            background: #f1f5ff;
+            border-radius: 10px;
+        }
+
+        .question p {
+            font-weight: bold;
+        }
+
+        label {
+            display: block;
+            margin: 12px;
+        }
+
+        button {
+            background: #00bcd4;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="quiz-container">
+
+    <h1>Online Quiz System</h1>
+    <h3>Welcome to the Quiz!</h3>
+
+    <form action="/submit_quiz" method="POST">
+
+        <div class="question">
+            <p>1. What does HTML stand for?</p>
+            <label><input type="radio" name="q1" value="a" required> Hyper Text Markup Language</label>
+            <label><input type="radio" name="q1" value="b"> High Text Machine Language</label>
+            <label><input type="radio" name="q1" value="c"> Hyper Tool Multi Language</label>
+            <label><input type="radio" name="q1" value="d"> Home Text Markup Language</label>
+        </div>
+
+        <div class="question">
+            <p>2. Which language is used for styling web pages?</p>
+            <label><input type="radio" name="q2" value="a" required> Python</label>
+            <label><input type="radio" name="q2" value="b"> CSS</label>
+            <label><input type="radio" name="q2" value="c"> Java</label>
+            <label><input type="radio" name="q2" value="d"> C</label>
+        </div>
+
+        <div class="question">
+            <p>3. Which of these is a programming language?</p>
+            <label><input type="radio" name="q3" value="a" required> HTML</label>
+            <label><input type="radio" name="q3" value="b"> CSS</label>
+            <label><input type="radio" name="q3" value="c"> Python</label>
+            <label><input type="radio" name="q3" value="d"> XML</label>
+        </div>
+
+        <div class="question">
+            <p>4. What does CPU stand for?</p>
+            <label><input type="radio" name="q4" value="a" required> Central Processing Unit</label>
+            <label><input type="radio" name="q4" value="b"> Computer Personal Unit</label>
+            <label><input type="radio" name="q4" value="c"> Central Program Utility</label>
+            <label><input type="radio" name="q4" value="d"> Control Processing User</label>
+        </div>
+
+        <div class="question">
+            <p>5. Which company developed Python?</p>
+            <label><input type="radio" name="q5" value="a" required> Microsoft</label>
+            <label><input type="radio" name="q5" value="b"> Google</label>
+            <label><input type="radio" name="q5" value="c"> Python Software Foundation</label>
+            <label><input type="radio" name="q5" value="d"> Apple</label>
+        </div>
+
+        <button type="submit">Submit Quiz</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
