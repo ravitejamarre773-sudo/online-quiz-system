@@ -5,7 +5,7 @@ from werkzeug.security import generate_password_hash, check_password_hash
 import os
 
 app = Flask(__name__)
-app.secret_key = "online_quiz_secret_key_2026"
+app.secret_key = os.environ.get("SECRET_KEY")
 
 DATABASE = "students.db"
 
