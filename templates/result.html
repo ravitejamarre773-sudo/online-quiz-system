@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Result</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef2f7;
+            text-align: center;
+            padding: 50px;
+        }
+        .result-box {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 400px;
+            margin: auto;
+        }
+        h1 {
+            color: #2563eb;
+        }
+        .score {
+            font-size: 30px;
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="result-box">
+        <h1>Quiz Completed!</h1>
+        <h2>Your Result</h2>
+
+        <p>Total Questions: {{ total }}</p>
+        <p>Correct Answers: {{ score }}</p>
+
+        <p class="score">{{ score }} / {{ total }}</p>
+
+        <h3>Congratulations!</h3>
+
+        <a href="/">Go to Home</a>
+    </div>
+</body>
+</html>
