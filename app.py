@@ -103,7 +103,7 @@ def login():
             session["student_name"] = student[1]
 
             flash("Login successful! Welcome.", "success")
-            return redirect(url_for("home"))
+            return redirect(url_for("quiz"))
 
         flash("Invalid email or password.", "error")
         return redirect(url_for("login"))
